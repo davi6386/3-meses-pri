@@ -1,0 +1,705 @@
+/* ===========================
+   GOOGLE FONTS
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom,
+            #020617,
+            #08142b,
+            #0f172a,
+            #020617);
+
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ===========================
+   ESTRELAS
+=========================== */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#ffe082 1px, transparent 1px);
+
+    background-size: 120px 120px;
+    background-position: 0 0, 60px 60px;
+
+    opacity: .25;
+
+    animation: stars 10s linear infinite;
+
+    pointer-events: none;
+}
+
+@keyframes stars {
+
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-120px);
+    }
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+section {
+
+    padding: 40px 20px;
+
+}
+
+h1 {
+
+    font-family: "Great Vibes", cursive;
+
+    font-size: 4rem;
+
+    color: #FFD54A;
+
+    text-shadow:
+        0 0 20px #FFD54A;
+
+}
+
+h2 {
+
+    color: #FFD54A;
+
+}
+
+p {
+
+    line-height: 1.9;
+
+}
+
+/* ===========================
+   BOTÃO
+=========================== */
+
+button {
+
+    cursor: pointer;
+
+    transition: .35s;
+
+}
+
+button:hover {
+
+    transform: scale(1.08);
+
+    box-shadow:
+        0 0 30px rgba(255, 212, 74, .4);
+
+}
+
+/* ===========================
+   CARTA
+=========================== */
+
+#letter div {
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, .1);
+
+}
+
+/* ==============================
+   LINHA DO TEMPO
+============================== */
+
+.timeline-section {
+    margin-bottom: 120px;
+}
+
+
+.timeline-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    margin-bottom: 70px;
+}
+
+
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: auto;
+}
+
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    width: 1px;
+    height: 100%;
+    background: rgba(212, 175, 55, 0.5);
+}
+
+
+.timeline-item {
+    position: relative;
+    padding-left: 70px;
+    margin-bottom: 70px;
+}
+
+
+.timeline-dot {
+    position: absolute;
+    left: 12px;
+    top: 5px;
+    width: 17px;
+    height: 17px;
+    background: #d4af37;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.6);
+}
+
+
+.timeline-content {
+
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    padding: 35px;
+    border-radius: 10px;
+
+    transition: 0.4s;
+}
+
+
+.timeline-content:hover {
+
+    transform: translateY(-5px);
+
+    border-color: rgba(212, 175, 55, 0.5);
+}
+
+
+.timeline-content span {
+
+    color: #d4af37;
+    font-size: 0.75rem;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+.timeline-content h3 {
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 1.5rem;
+
+    font-weight: 400;
+
+    margin: 15px 0;
+}
+
+
+.timeline-content p {
+
+    color: #b0b8c4;
+
+    font-size: 0.95rem;
+
+    line-height: 1.8;
+
+    font-weight: 300;
+
+}
+
+
+.timeline-content.final {
+
+    border-color: rgba(212, 175, 55, 0.3);
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:768px) {
+
+    .timeline-title {
+        font-size: 2rem;
+    }
+
+
+    .timeline-item {
+        padding-left: 55px;
+    }
+
+
+    .timeline::before {
+        left: 15px;
+    }
+
+
+    .timeline-dot {
+        left: 7px;
+    }
+
+
+    .timeline-content {
+        padding: 25px;
+    }
+
+}
+
+/* ===========================
+   GALERIA
+=========================== */
+
+.card {
+
+    width: 100%;
+
+    border-radius: 25px;
+
+    transition: .4s;
+
+    cursor: pointer;
+
+    box-shadow:
+
+        0 15px 35px rgba(0, 0, 0, .3);
+
+}
+
+.card:hover {
+
+    transform:
+
+        translateY(-8px) scale(1.02);
+
+}
+
+
+
+/* ===========================
+   CONTADOR
+=========================== */
+
+.box {
+
+    background: rgba(255, 255, 255, .06);
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    min-width: 80px;
+
+    backdrop-filter: blur(15px);
+
+}
+
+.number {
+
+    font-size: 2rem;
+
+    font-weight: bold;
+
+    color: #FFD54A;
+
+}
+
+/* ===========================
+   SCROLL
+=========================== */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #FFD54A;
+
+    border-radius: 20px;
+
+}
+
+::-webkit-scrollbar-track {
+
+    background: #08142b;
+
+}
+
+/* ===========================
+   RESPONSIVO
+=========================== */
+
+@media(min-width:768px) {
+
+    h1 {
+
+        font-size: 6rem;
+
+    }
+
+    .number {
+
+        font-size: 3rem;
+
+    }
+
+    section {
+
+        padding: 80px;
+
+    }
+
+}
+
+/*==========================
+ HERO
+===========================*/
+
+#hero {
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+
+        linear-gradient(180deg,
+
+            #020617,
+
+            #071227,
+
+            #0f172a);
+
+}
+
+/* Lua */
+
+#moon {
+
+    position: absolute;
+
+    top: 60px;
+
+    right: 40px;
+
+    width: 80px;
+
+    height: 80px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    box-shadow:
+
+        0 0 60px white,
+
+        0 0 120px rgba(255, 255, 255, .3);
+
+    opacity: .8;
+
+}
+
+/* Estrelas */
+
+#stars {
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+
+        radial-gradient(#fff 1px, transparent 1px);
+
+    background-size: 80px 80px;
+
+    opacity: .35;
+
+    animation: moveStars 60s linear infinite;
+
+}
+
+@keyframes moveStars {
+
+    from {
+
+        transform: translateY(0);
+
+    }
+
+    to {
+
+        transform: translateY(-300px);
+
+    }
+
+}
+
+/* Girassol */
+
+#sunflower-container {
+
+    width: 260px;
+
+    height: 260px;
+
+    margin-bottom: 35px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    animation: float 3s ease-in-out infinite;
+
+}
+
+@keyframes float {
+
+    0% {
+
+        transform: translateY(0px);
+
+    }
+
+    50% {
+
+        transform: translateY(-10px);
+
+    }
+
+    100% {
+
+        transform: translateY(0px);
+
+    }
+
+}
+
+.hero-title {
+
+    font-family: "Great Vibes";
+
+    font-size: 60px;
+
+    color: #FFD54A;
+
+    margin-bottom: 20px;
+
+    text-shadow:
+
+        0 0 25px #FFD54A;
+
+}
+
+.hero-subtitle {
+
+    max-width: 330px;
+
+    margin: auto;
+
+    line-height: 1.8;
+
+    margin-bottom: 40px;
+
+    font-size: 18px;
+
+}
+
+#enter {
+
+    padding: 16px 45px;
+
+    border: none;
+
+    border-radius: 999px;
+
+    background: #FFD54A;
+
+    color: #111;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    transition: .4s;
+
+}
+
+#enter:hover {
+
+    transform: scale(1.08);
+
+    box-shadow:
+
+        0 0 30px #FFD54A;
+
+}
+
+/* celular */
+
+@media(max-width:480px) {
+
+    .hero-title {
+
+        font-size: 46px;
+
+    }
+
+    .hero-subtitle {
+
+        font-size: 16px;
+
+    }
+
+    #moon {
+
+        width: 60px;
+
+        height: 60px;
+
+    }
+
+}
+
+/*==========================
+ GIRASSOL
+===========================*/
+
+#sunflower {
+
+    width: 100%;
+
+    height: auto;
+
+    overflow: visible;
+
+    animation: sway 5s ease-in-out infinite;
+
+    transform-origin: center bottom;
+
+}
+
+.petal {
+
+    fill: #FFD43B;
+
+    stroke: #FFC107;
+
+    stroke-width: 2;
+
+    filter: drop-shadow(0 0 10px rgba(255, 215, 0, .4));
+
+    transform-origin: 150px 150px;
+
+    animation: petalGlow 3s infinite alternate;
+
+}
+
+.center {
+
+    fill: #5D4037;
+
+}
+
+.center2 {
+
+    fill: #3E2723;
+
+}
+
+.stem {
+
+    fill: #2E7D32;
+
+}
+
+.leaf {
+
+    fill: #388E3C;
+
+}
+
+/* balanço */
+
+@keyframes sway {
+
+    0% {
+
+        transform: rotate(-2deg);
+
+    }
+
+    50% {
+
+        transform: rotate(2deg);
+
+    }
+
+    100% {
+
+        transform: rotate(-2deg);
+
+    }
+
+}
+
+/* brilho */
+
+@keyframes petalGlow {
+
+    from {
+
+        filter: drop-shadow(0 0 6px rgba(255, 215, 0, .3));
+
+    }
+
+    to {
+
+        filter: drop-shadow(0 0 20px rgba(255, 230, 0, .8));
+
+    }
+
+}
